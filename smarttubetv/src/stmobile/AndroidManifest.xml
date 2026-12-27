@@ -126,6 +126,11 @@
             android:screenOrientation="portrait"
             android:theme="@style/Theme.SmarterTube.Mobile" />
 
+        <activity
+            android:name="com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MetroPhoneActivity"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+
         <!-- "View all": one Home row as a vertical list. -->
         <activity
             android:name="com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MobileRowActivity"

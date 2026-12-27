@@ -42,6 +42,11 @@ public class MobileBrowseActivity extends MobileActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.mobile_browse_activity);
 
+        // Metro panorama on a fresh start
+        if (savedInstanceState == null) {
+            startActivity(new android.content.Intent(this, MetroPhoneActivity.class));
+        }
+
         if (getSupportFragmentManager().findFragmentById(R.id.mobile_browse_root) == null) {
             getSupportFragmentManager().beginTransaction()
                     .replace(R.id.mobile_browse_root, new MobileBrowseFragment())
