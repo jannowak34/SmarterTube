@@ -26,6 +26,7 @@ import com.liskovsoft.smartyoutubetv2.common.prefs.GeneralData;
 import com.liskovsoft.smartyoutubetv2.common.prefs.PlayerData;
 import com.liskovsoft.smartyoutubetv2.common.prefs.PlayerTweaksData;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MobileBrowseActivity;
+import com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MetroPhoneActivity;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.channel.MobileChannelActivity;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.channeluploads.MobileChannelUploadsActivity;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.dialogs.MobileAppDialogActivity;
@@ -115,7 +116,7 @@ public class MobileApplication extends MainApplication {
             public void onActivityCreated(Activity activity, Bundle savedInstanceState) {
                 if (activity instanceof SplashActivity) {
                     mSplashActive = true;
-                } else if (activity instanceof MobileBrowseActivity) {
+                } else if (activity instanceof MetroPhoneActivity) {
                     mHomeTaskId = activity.getTaskId();
                 }
             }
@@ -280,17 +281,17 @@ public class MobileApplication extends MainApplication {
     protected void setupViewManager() {
         ViewManager viewManager = ViewManager.instance(this);
 
-        viewManager.setRoot(MobileBrowseActivity.class);
+        viewManager.setRoot(MetroPhoneActivity.class);
         viewManager.register(SplashView.class, SplashActivity.class); // root activity, no parent
-        viewManager.register(BrowseView.class, MobileBrowseActivity.class); // phone Home
-        viewManager.register(PlaybackView.class, MobilePlaybackActivity.class, MobileBrowseActivity.class);
+        viewManager.register(BrowseView.class, MetroPhoneActivity.class); // phone Home
+        viewManager.register(PlaybackView.class, MobilePlaybackActivity.class, MetroPhoneActivity.class);
         viewManager.register(AppDialogView.class, MobileAppDialogActivity.class, MobilePlaybackActivity.class);
-        viewManager.register(SearchView.class, MobileSearchActivity.class, MobileBrowseActivity.class);
-        viewManager.register(SignInView.class, MobileSignInActivity.class, MobileBrowseActivity.class);
-        viewManager.register(AddDeviceView.class, AddDeviceActivity.class, MobileBrowseActivity.class);
-        viewManager.register(ChannelView.class, MobileChannelActivity.class, MobileBrowseActivity.class);
-        viewManager.register(ChannelUploadsView.class, MobileChannelUploadsActivity.class, MobileBrowseActivity.class);
-        viewManager.register(WebBrowserView.class, WebBrowserActivity.class, MobileBrowseActivity.class);
+        viewManager.register(SearchView.class, MobileSearchActivity.class, MetroPhoneActivity.class);
+        viewManager.register(SignInView.class, MobileSignInActivity.class, MetroPhoneActivity.class);
+        viewManager.register(AddDeviceView.class, AddDeviceActivity.class, MetroPhoneActivity.class);
+        viewManager.register(ChannelView.class, MobileChannelActivity.class, MetroPhoneActivity.class);
+        viewManager.register(ChannelUploadsView.class, MobileChannelUploadsActivity.class, MetroPhoneActivity.class);
+        viewManager.register(WebBrowserView.class, WebBrowserActivity.class, MetroPhoneActivity.class);
     }
 
     /** Lifecycle callbacks with empty defaults, so callers override only what they need. */

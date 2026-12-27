@@ -29,6 +29,7 @@ import com.liskovsoft.smartyoutubetv2.common.app.presenters.YTSignInPresenter;
 import com.liskovsoft.smartyoutubetv2.common.app.views.SignInView;
 import com.liskovsoft.smartyoutubetv2.common.utils.Utils;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MobileBrowseActivity;
+import com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MetroPhoneActivity;
 import com.liskovsoft.smartyoutubetv2.mobile.ui.dialogs.MobileAppDialogActivity;
 import com.liskovsoft.smartyoutubetv2.tv.R;
 import com.liskovsoft.youtubeapi.service.YouTubeServiceManager;
@@ -264,7 +265,7 @@ public class MobileSignInFragment extends Fragment implements SignInView {
             MobileAppDialogActivity.suppressNextDialog();
         }
 
-        Intent intent = new Intent(activity, MobileBrowseActivity.class);
+        Intent intent = new Intent(activity, MetroPhoneActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         activity.startActivity(intent);
         activity.finish();
@@ -296,7 +297,7 @@ public class MobileSignInFragment extends Fragment implements SignInView {
         if (activity == null) {
             return;
         }
-        Intent intent = new Intent(activity, MobileBrowseActivity.class);
+        Intent intent = new Intent(activity, MetroPhoneActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP
                 | Intent.FLAG_ACTIVITY_SINGLE_TOP
                 | Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);

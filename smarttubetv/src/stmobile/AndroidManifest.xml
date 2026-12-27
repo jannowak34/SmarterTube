@@ -127,7 +127,7 @@
             android:theme="@style/Theme.SmarterTube.Mobile" />
 
         <activity
-            android:name="com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MetroPhoneActivity"
+            android:name="com.liskovsoft.smartyoutubetv2.mobile.ui.browse.MetroPhoneActivity" android:launchMode="singleTask"
             android:screenOrientation="portrait"
             android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
 
