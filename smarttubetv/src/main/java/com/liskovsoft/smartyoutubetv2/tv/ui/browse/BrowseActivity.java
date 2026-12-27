@@ -19,6 +19,11 @@ public class BrowseActivity extends LeanbackActivity {
             // Failed resolution of: Landroidx/lifecycle/ViewTreeLifecycleOwner;
             MessageHelpers.showMessage(this, e.getMessage());
         }
+
+        // Metro start screen, only on a fresh start
+        if (savedInstanceState == null && isTaskRoot()) {
+            startActivity(new android.content.Intent(this, com.liskovsoft.smartyoutubetv2.tv.ui.main.MetroHubActivity.class));
+        }
     }
 
     @Override
